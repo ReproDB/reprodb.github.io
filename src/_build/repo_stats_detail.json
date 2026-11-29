@@ -6813,6 +6813,19 @@
     "pushed_at": "2024-02-12T08:26:51Z"
   },
   {
+    "title": "FrozenHot Cache: Rethinking Cache Management for Modern Software",
+    "url": "https://github.com/USTCqzy/FrozenHot",
+    "conference": "EUROSYS",
+    "year": 2023,
+    "area": "systems",
+    "stars": 28,
+    "forks": 3,
+    "description": "",
+    "language": "Python",
+    "name": "ziyueqiu/FrozenHot",
+    "pushed_at": "2024-03-17T10:17:02Z"
+  },
+  {
     "title": "NearPM: A Near-memory Processing Prototype for Storage-class Workloads",
     "url": "https://github.com/YasasSeneviratne/NearPMHW",
     "conference": "EUROSYS",
@@ -6915,6 +6928,19 @@
     "language": "C",
     "name": "tinysystems/easeIO",
     "pushed_at": "2023-03-13T19:20:03Z"
+  },
+  {
+    "title": "DyTIS: A Dynamic Dataset Targeted Index Structure Simultaneously Efficient for Search, Insert, and Scan",
+    "url": "https://github.com/unist-ssl/DyTIS",
+    "conference": "EUROSYS",
+    "year": 2023,
+    "area": "systems",
+    "stars": 14,
+    "forks": 2,
+    "description": "Open-source repository for the paper \"DyTIS: A Dynamic Dataset Targeted Index Structure Simultaneously Efficient for Sea",
+    "language": "C++",
+    "name": "unist-ssl/DyTIS",
+    "pushed_at": "2023-05-16T05:21:34Z"
   },
   {
     "title": "Fail through the Cracks: Cross-System Interaction Failures in Modern Cloud Systems",
@@ -8276,6 +8302,19 @@
     "pushed_at": "2023-11-23T19:29:14Z"
   },
   {
+    "title": "GraphGuard: Detecting and Counteracting Training Data Misuse in Graph Neural Networks",
+    "url": "https://github.com/GraphGuard/GraphGuard-Proactive",
+    "conference": "NDSS",
+    "year": 2024,
+    "area": "security",
+    "stars": 1,
+    "forks": 1,
+    "description": "",
+    "language": "Python",
+    "name": "GraphGuard/GraphGuard-Proactive",
+    "pushed_at": "2023-11-23T19:29:14Z"
+  },
+  {
     "title": "VETEOS: Statically Vetting EOSIO Contracts for the Groundhog Day Vulnerabilities",
     "url": "https://github.com/HKJL10201/VetEOS",
     "conference": "NDSS",
@@ -8391,6 +8430,19 @@
     "language": "Jupyter Notebook",
     "name": "danielaLopes/sumo",
     "pushed_at": "2024-11-21T08:45:14Z"
+  },
+  {
+    "title": "CamPro: Camera-based Anti-Facial Recognition",
+    "url": "https://github.com/forget2save/CamPro",
+    "conference": "NDSS",
+    "year": 2024,
+    "area": "security",
+    "stars": 6,
+    "forks": 0,
+    "description": "NDSS 2024 - CamPro: Camera-based Anti-Facial Recognition",
+    "language": "Python",
+    "name": "forget2save/CamPro",
+    "pushed_at": "2023-11-19T08:58:49Z"
   },
   {
     "title": "Facilitating Non-Intrusive In-Vivo Firmware Testing with Stateless Instrumentation",
@@ -8570,6 +8622,19 @@
     "language": "C++",
     "name": "smhafiz/private_queries_it_pir",
     "pushed_at": "2023-11-30T09:20:06Z"
+  },
+  {
+    "title": "BliMe: Verifiably Secure Outsourced Computation with Hardware-Enforced Taint Tracking",
+    "url": "https://github.com/ssg-research/BliMe",
+    "conference": "NDSS",
+    "year": 2024,
+    "area": "security",
+    "stars": 5,
+    "forks": 0,
+    "description": "Blinded Memory, a new architecture for secure outsourced computation",
+    "language": "",
+    "name": "ssg-research/BliMe",
+    "pushed_at": "2023-11-20T19:22:17Z"
   },
   {
     "title": "Acoustic Keystroke Leakage on Smart Televisions",
@@ -8995,6 +9060,19 @@
     "language": "Python",
     "name": "adityasaky/gittuf-ndss-eval",
     "pushed_at": "2024-12-01T04:10:01Z"
+  },
+  {
+    "title": "SHAFT: Secure, Handy, Accurate and Fast Transformer Inference",
+    "url": "https://github.com/andeskyl/SHAFT",
+    "conference": "NDSS",
+    "year": 2025,
+    "area": "security",
+    "stars": 29,
+    "forks": 9,
+    "description": "A framework for secure, handy, accurate, and fast transformer inference",
+    "language": "Python",
+    "name": "andeskyl/SHAFT",
+    "pushed_at": "2026-11-23T13:04:29Z"
   },
   {
     "title": "Iris: Dynamic Privacy Preserving Search in Authenticated Chord Peer-to-Peer Networks",
@@ -9577,6 +9655,19 @@
     "pushed_at": "2026-01-20T07:15:31Z"
   },
   {
+    "title": "Incident Response Planning Using a Lightweight Large Language Model with Reduced Hallucination",
+    "url": "https://github.com/Kim-Hammar/llm_incident_response_ndss26",
+    "conference": "NDSS",
+    "year": 2026,
+    "area": "security",
+    "stars": 18,
+    "forks": 2,
+    "description": "Artifacts for the paper \"Incident Response Planning Using a Lightweight Large Language Model with Reduced Hallucination\"",
+    "language": "Python",
+    "name": "Kim-Hammar/llm_incident_response_ndss26",
+    "pushed_at": "2026-06-02T11:45:14Z"
+  },
+  {
     "title": "PrivCode: When Code Synthesis Meets Differential Privacy",
     "url": "https://github.com/Liuzzyg/PrivCode",
     "conference": "NDSS",
@@ -9642,6 +9733,19 @@
     "pushed_at": "2025-09-02T13:01:32Z"
   },
   {
+    "title": "Achieving Interpretable DL-based Web Attack Detection through Malicious Payload Localization",
+    "url": "https://github.com/Sec-AI-research/WebSpotter",
+    "conference": "NDSS",
+    "year": 2026,
+    "area": "security",
+    "stars": 7,
+    "forks": 0,
+    "description": "",
+    "language": "Python",
+    "name": "Sec-AI-research/WebSpotter",
+    "pushed_at": "2025-08-28T07:22:55Z"
+  },
+  {
     "title": "Faster Than Ever: A New Lightweight Private Set Intersection and Its Variants",
     "url": "https://github.com/ShallMate/OurPSI",
     "conference": "NDSS",
@@ -9679,6 +9783,19 @@
     "language": "Go",
     "name": "DSSLab-Tsinghua/Koala-NDSS-AE",
     "pushed_at": "2025-12-29T09:04:09Z"
+  },
+  {
+    "title": "Learning from Leakage: Database Reconstruction from Just a Few Multidimensional Range Queries",
+    "url": "https://github.com/ZIMUQIN-L/REMIN-attack",
+    "conference": "NDSS",
+    "year": 2026,
+    "area": "security",
+    "stars": 0,
+    "forks": 0,
+    "description": "",
+    "language": "Python",
+    "name": "ZIMUQIN-L/REMIN-attack",
+    "pushed_at": "2025-11-26T16:07:08Z"
   },
   {
     "title": "Cryptobazaar: Private Sealed-bid Auctions at Scale",
@@ -16940,6 +17057,19 @@
     "pushed_at": "2024-12-31T17:40:01Z"
   },
   {
+    "title": "Characterization and Prediction of Deep Learning Workloads in Large-Scale GPU Datacenters",
+    "url": "https://github.com/S-Lab-System-Group/HeliosArtifact",
+    "conference": "SC",
+    "year": 2021,
+    "area": "systems",
+    "stars": 22,
+    "forks": 4,
+    "description": "HeliosArtifact",
+    "language": "Jupyter Notebook",
+    "name": "S-Lab-System-Group/HeliosArtifact",
+    "pushed_at": "2022-09-27T07:43:30Z"
+  },
+  {
     "title": "Whale: Efficient One-to-Many Data Partitioning in RDMA-assisted Distributed Stream Processing Systems",
     "url": "https://github.com/Whale2021/Whale",
     "conference": "SC",
@@ -17350,6 +17480,19 @@
     "pushed_at": "2024-04-06T00:38:57Z"
   },
   {
+    "title": "Reverse-Mode Automatic Differentiation and Optimization of GPU Kernels via Enzyme full strip note",
+    "url": "https://github.com/wsmoses/Enzyme-GPU-Tests",
+    "conference": "SC",
+    "year": 2021,
+    "area": "systems",
+    "stars": 11,
+    "forks": 6,
+    "description": "This repo contains the benchmarks for Enzyme on GPU's",
+    "language": "LLVM",
+    "name": "EnzymeAD/Enzyme-GPU-Tests",
+    "pushed_at": "2026-11-20T13:44:51Z"
+  },
+  {
     "title": "Temporal Vectorization for Stencils",
     "url": "https://github.com/yuan-liang/VecTime",
     "conference": "SC",
@@ -17361,6 +17504,19 @@
     "language": "C",
     "name": "yuan-liang/VecTime",
     "pushed_at": "2021-08-09T15:17:42Z"
+  },
+  {
+    "title": "Simurgh: A Fully Decentralized and Secure NVMM User Space File System",
+    "url": "https://github.com/zdv-research/Simurgh_SC21_AD",
+    "conference": "SC",
+    "year": 2021,
+    "area": "systems",
+    "stars": 5,
+    "forks": 1,
+    "description": "",
+    "language": "C",
+    "name": "zdv-research/Simurgh_SC21_AD",
+    "pushed_at": "2022-10-12T04:33:46Z"
   },
   {
     "title": "Exploiting User Activeness for Data Retention in HPC Systems",

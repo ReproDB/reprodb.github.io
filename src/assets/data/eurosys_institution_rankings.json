@@ -199,40 +199,6 @@
     "scope": null
   },
   {
-    "affiliation": "Carnegie Mellon University",
-    "country": "United States",
-    "country_code": "US",
-    "combined_score": 52,
-    "artifact_score": 35,
-    "artifact_citations": 0,
-    "citation_score": 0,
-    "ae_score": 17,
-    "ae_ratio": 2.06,
-    "role": "Producer",
-    "artifact_count": 12,
-    "badges_functional": 12,
-    "badges_reproducible": 11,
-    "ae_memberships": 5,
-    "chair_count": 1,
-    "total_papers": 15,
-    "artifact_pct": 80.0,
-    "author_count": 15,
-    "conferences": [
-      "EUROSYS"
-    ],
-    "years": {
-      "2026": 10,
-      "2025": 4,
-      "2024": 0,
-      "2023": 1,
-      "2022": 1,
-      "2021": 0,
-      "2027": 1
-    },
-    "top_authors": [],
-    "scope": null
-  },
-  {
     "affiliation": "Alibaba",
     "country": "China",
     "country_code": "CN",
@@ -329,6 +295,40 @@
       "2022": 0,
       "2021": 2,
       "2027": 5
+    },
+    "top_authors": [],
+    "scope": null
+  },
+  {
+    "affiliation": "Carnegie Mellon University",
+    "country": "United States",
+    "country_code": "US",
+    "combined_score": 49,
+    "artifact_score": 32,
+    "artifact_citations": 0,
+    "citation_score": 0,
+    "ae_score": 17,
+    "ae_ratio": 1.88,
+    "role": "Balanced",
+    "artifact_count": 11,
+    "badges_functional": 11,
+    "badges_reproducible": 10,
+    "ae_memberships": 5,
+    "chair_count": 1,
+    "total_papers": 13,
+    "artifact_pct": 84.6,
+    "author_count": 14,
+    "conferences": [
+      "EUROSYS"
+    ],
+    "years": {
+      "2026": 9,
+      "2025": 4,
+      "2024": 0,
+      "2023": 1,
+      "2022": 1,
+      "2021": 0,
+      "2027": 1
     },
     "top_authors": [],
     "scope": null
@@ -500,6 +500,39 @@
     "scope": null
   },
   {
+    "affiliation": "Harbin Institute of Technology",
+    "country": "China",
+    "country_code": "CN",
+    "combined_score": 39,
+    "artifact_score": 39,
+    "artifact_citations": 0,
+    "citation_score": 0,
+    "ae_score": 0,
+    "ae_ratio": null,
+    "role": "Producer",
+    "artifact_count": 15,
+    "badges_functional": 15,
+    "badges_reproducible": 9,
+    "ae_memberships": 0,
+    "chair_count": 0,
+    "total_papers": 20,
+    "artifact_pct": 75.0,
+    "author_count": 9,
+    "conferences": [
+      "EUROSYS"
+    ],
+    "years": {
+      "2026": 7,
+      "2025": 6,
+      "2024": 1,
+      "2023": 0,
+      "2022": 1,
+      "2021": 0
+    },
+    "top_authors": [],
+    "scope": null
+  },
+  {
     "affiliation": "University of Wisconsin-Madison",
     "country": "United States",
     "country_code": "US",
@@ -625,39 +658,6 @@
       "2023": 2,
       "2022": 2,
       "2021": 1
-    },
-    "top_authors": [],
-    "scope": null
-  },
-  {
-    "affiliation": "Harbin Institute of Technology",
-    "country": "China",
-    "country_code": "CN",
-    "combined_score": 36,
-    "artifact_score": 36,
-    "artifact_citations": 0,
-    "citation_score": 0,
-    "ae_score": 0,
-    "ae_ratio": null,
-    "role": "Producer",
-    "artifact_count": 14,
-    "badges_functional": 14,
-    "badges_reproducible": 8,
-    "ae_memberships": 0,
-    "chair_count": 0,
-    "total_papers": 18,
-    "artifact_pct": 77.8,
-    "author_count": 8,
-    "conferences": [
-      "EUROSYS"
-    ],
-    "years": {
-      "2026": 6,
-      "2025": 6,
-      "2024": 1,
-      "2023": 0,
-      "2022": 1,
-      "2021": 0
     },
     "top_authors": [],
     "scope": null

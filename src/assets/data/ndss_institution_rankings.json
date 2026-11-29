@@ -34,26 +34,26 @@
     "affiliation": "Tsinghua University",
     "country": "China",
     "country_code": "CN",
-    "combined_score": 82,
-    "artifact_score": 61,
+    "combined_score": 79,
+    "artifact_score": 58,
     "artifact_citations": 0,
     "citation_score": 0,
     "ae_score": 21,
-    "ae_ratio": 2.9,
+    "ae_ratio": 2.76,
     "role": "Producer",
-    "artifact_count": 22,
-    "badges_functional": 21,
-    "badges_reproducible": 18,
+    "artifact_count": 21,
+    "badges_functional": 20,
+    "badges_reproducible": 17,
     "ae_memberships": 7,
     "chair_count": 0,
-    "total_papers": 63,
-    "artifact_pct": 34.9,
-    "author_count": 13,
+    "total_papers": 61,
+    "artifact_pct": 34.4,
+    "author_count": 12,
     "conferences": [
       "NDSS"
     ],
     "years": {
-      "2026": 15,
+      "2026": 14,
       "2025": 4,
       "2024": 6,
       "2027": 2
@@ -1167,6 +1167,36 @@
     "scope": null
   },
   {
+    "affiliation": "Manipal Academy of Higher Education",
+    "country": "India",
+    "country_code": "IN",
+    "combined_score": 16,
+    "artifact_score": 13,
+    "artifact_citations": 0,
+    "citation_score": 0,
+    "ae_score": 3,
+    "ae_ratio": 4.33,
+    "role": "Producer",
+    "artifact_count": 5,
+    "badges_functional": 5,
+    "badges_reproducible": 3,
+    "ae_memberships": 1,
+    "chair_count": 0,
+    "total_papers": 6,
+    "artifact_pct": 83.3,
+    "author_count": 4,
+    "conferences": [
+      "NDSS"
+    ],
+    "years": {
+      "2026": 3,
+      "2025": 1,
+      "2024": 2
+    },
+    "top_authors": [],
+    "scope": null
+  },
+  {
     "affiliation": "University of Queensland",
     "country": "Australia",
     "country_code": "AU",
@@ -1656,9 +1686,9 @@
     "scope": null
   },
   {
-    "affiliation": "Manipal Academy of Higher Education",
-    "country": "India",
-    "country_code": "IN",
+    "affiliation": "Oklahoma State University",
+    "country": "United States",
+    "country_code": "US",
     "combined_score": 13,
     "artifact_score": 10,
     "artifact_citations": 0,
@@ -1678,9 +1708,10 @@
       "NDSS"
     ],
     "years": {
-      "2026": 2,
-      "2025": 1,
-      "2024": 2
+      "2026": 3,
+      "2025": 0,
+      "2024": 1,
+      "2027": 1
     },
     "top_authors": [],
     "scope": null
@@ -2985,37 +3016,6 @@
       "2026": 1,
       "2025": 1,
       "2024": 0,
-      "2027": 1
-    },
-    "top_authors": [],
-    "scope": null
-  },
-  {
-    "affiliation": "Oklahoma State University",
-    "country": "United States",
-    "country_code": "US",
-    "combined_score": 8,
-    "artifact_score": 5,
-    "artifact_citations": 0,
-    "citation_score": 0,
-    "ae_score": 3,
-    "ae_ratio": 1.67,
-    "role": "Balanced",
-    "artifact_count": 2,
-    "badges_functional": 2,
-    "badges_reproducible": 1,
-    "ae_memberships": 1,
-    "chair_count": 0,
-    "total_papers": 2,
-    "artifact_pct": 100.0,
-    "author_count": 2,
-    "conferences": [
-      "NDSS"
-    ],
-    "years": {
-      "2026": 1,
-      "2025": 0,
-      "2024": 1,
       "2027": 1
     },
     "top_authors": [],

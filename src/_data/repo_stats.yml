@@ -1,21 +1,21 @@
 overall:
-  github_repos: 2308
-  total_stars: 635022
-  total_forks: 125764
+  github_repos: 2319
+  total_stars: 635167
+  total_forks: 125791
   max_stars: 97355
   max_forks: 28694
-  zenodo_repos: 1296
-  total_views: 500251
-  total_downloads: 341001
-  avg_stars: 275.1
-  avg_forks: 54.5
-  median_stars: 6.0
-  median_forks: 1.0
+  zenodo_repos: 1324
+  total_views: 510954
+  total_downloads: 345045
+  avg_stars: 273.9
+  avg_forks: 54.2
+  median_stars: 6
+  median_forks: 1
   p25_stars: 1.0
   p75_stars: 23.0
   p25_forks: 0.0
   p75_forks: 5.0
-  last_updated: 2026-11-22 20:48:10 UTC
+  last_updated: 2026-11-29 20:42:12 UTC
 by_conference:
 - name: ACSAC
   github_repos: 284
@@ -560,15 +560,15 @@ by_conference:
     - Adrian Taylor
     - Marzia Zaman
 - name: EUROSYS
-  github_repos: 166
-  total_stars: 15296
-  total_forks: 2370
-  avg_stars: 92.1
-  avg_forks: 14.3
+  github_repos: 168
+  total_stars: 15338
+  total_forks: 2375
+  avg_stars: 91.3
+  avg_forks: 14.1
   median_stars: 5.0
   median_forks: 1.0
   p25_stars: 2.0
-  p75_stars: 17.2
+  p75_stars: 17.8
   p25_forks: 0.0
   p75_forks: 4.0
   max_stars: 10867
@@ -599,17 +599,17 @@ by_conference:
     p25_forks: 1.0
     p75_forks: 7.2
   - year: 2023
-    github_repos: 12
-    total_stars: 250
-    total_forks: 300
-    avg_stars: 20.8
-    avg_forks: 25.0
-    median_stars: 6.0
-    median_forks: 1.0
-    p25_stars: 1.2
-    p75_stars: 14.0
+    github_repos: 14
+    total_stars: 292
+    total_forks: 305
+    avg_stars: 20.9
+    avg_forks: 21.8
+    median_stars: 8.0
+    median_forks: 1.5
+    p25_stars: 1.8
+    p75_stars: 17.5
     p25_forks: 0.0
-    p75_forks: 4.8
+    p75_forks: 4.2
   - year: 2024
     github_repos: 13
     total_stars: 196
@@ -773,13 +773,13 @@ by_conference:
     - Ramachandran Ramjee
     - Nipun Kwatra
 - name: NDSS
-  github_repos: 136
-  total_stars: 205964
-  total_forks: 45417
-  avg_stars: 1514.4
-  avg_forks: 333.9
-  median_stars: 5.5
-  median_forks: 1.0
+  github_repos: 142
+  total_stars: 206029
+  total_forks: 45428
+  avg_stars: 1450.9
+  avg_forks: 319.9
+  median_stars: 6
+  median_forks: 1
   p25_stars: 2.0
   p75_stars: 17.0
   p25_forks: 0.0
@@ -788,37 +788,37 @@ by_conference:
   max_forks: 25140
   years:
   - year: 2024
-    github_repos: 32
-    total_stars: 31244
+    github_repos: 34
+    total_stars: 31255
     total_forks: 5619
-    avg_stars: 976.4
-    avg_forks: 175.6
-    median_stars: 12.5
+    avg_stars: 919.3
+    avg_forks: 165.3
+    median_stars: 12.0
     median_forks: 1.0
     p25_stars: 3.0
-    p75_stars: 23.8
-    p25_forks: 1.0
+    p75_stars: 23.2
+    p25_forks: 0.0
     p75_forks: 4.0
   - year: 2025
-    github_repos: 57
-    total_stars: 174423
-    total_forks: 39753
-    avg_stars: 3060.1
-    avg_forks: 697.4
-    median_stars: 7
-    median_forks: 2
+    github_repos: 58
+    total_stars: 174452
+    total_forks: 39762
+    avg_stars: 3007.8
+    avg_forks: 685.6
+    median_stars: 8.0
+    median_forks: 2.0
     p25_stars: 2.0
-    p75_stars: 20.0
+    p75_stars: 20.5
     p25_forks: 0.0
     p75_forks: 4.0
   - year: 2026
-    github_repos: 47
-    total_stars: 297
-    total_forks: 45
-    avg_stars: 6.3
-    avg_forks: 1.0
-    median_stars: 3
-    median_forks: 1
+    github_repos: 50
+    total_stars: 322
+    total_forks: 47
+    avg_stars: 6.4
+    avg_forks: 0.9
+    median_stars: 3.0
+    median_forks: 0.5
     p25_stars: 1.0
     p75_stars: 8.0
     p25_forks: 0.0
@@ -1312,32 +1312,32 @@ by_conference:
     - Nishanth Chandran
     - Divya Gupta 0001
 - name: SC
-  github_repos: 41
-  total_stars: 19193
-  total_forks: 4966
-  avg_stars: 468.1
-  avg_forks: 121.1
-  median_stars: 5
-  median_forks: 1
+  github_repos: 44
+  total_stars: 19231
+  total_forks: 4977
+  avg_stars: 437.1
+  avg_forks: 113.1
+  median_stars: 6.5
+  median_forks: 1.5
   p25_stars: 0.0
-  p75_stars: 13.0
-  p25_forks: 0.0
-  p75_forks: 6.5
+  p75_stars: 13.5
+  p25_forks: 0.2
+  p75_forks: 6.0
   max_stars: 18457
   max_forks: 4767
   years:
   - year: 2021
-    github_repos: 41
-    total_stars: 19193
-    total_forks: 4966
-    avg_stars: 468.1
-    avg_forks: 121.1
-    median_stars: 5
-    median_forks: 1
+    github_repos: 44
+    total_stars: 19231
+    total_forks: 4977
+    avg_stars: 437.1
+    avg_forks: 113.1
+    median_stars: 6.5
+    median_forks: 1.5
     p25_stars: 0.0
-    p75_stars: 13.0
-    p25_forks: 0.0
-    p75_forks: 6.5
+    p75_stars: 13.5
+    p25_forks: 0.2
+    p75_forks: 6.0
   top_repos:
   - title: Efficient Large-Scale Language Model Training on GPU Clusters
     url: https://github.com/NVIDIA/Megatron-LM
@@ -2332,15 +2332,15 @@ by_year:
   max_stars: 14370
   max_forks: 1850
 - year: 2021
-  github_repos: 211
-  total_stars: 42275
-  total_forks: 7364
-  avg_stars: 200.4
-  avg_forks: 34.9
-  median_stars: 11
-  median_forks: 3
+  github_repos: 214
+  total_stars: 42313
+  total_forks: 7375
+  avg_stars: 197.7
+  avg_forks: 34.5
+  median_stars: 11.0
+  median_forks: 3.0
   p25_stars: 3.0
-  p75_stars: 34.0
+  p75_stars: 33.2
   p25_forks: 1.0
   p75_forks: 8.0
   max_stars: 18457
@@ -2360,10 +2360,10 @@ by_year:
   max_stars: 64474
   max_forks: 28694
 - year: 2023
-  github_repos: 328
-  total_stars: 17870
-  total_forks: 3180
-  avg_stars: 54.5
+  github_repos: 330
+  total_stars: 17912
+  total_forks: 3185
+  avg_stars: 54.3
   avg_forks: 9.7
   median_stars: 10.0
   median_forks: 2.0
@@ -2374,12 +2374,12 @@ by_year:
   max_stars: 1853
   max_forks: 279
 - year: 2024
-  github_repos: 423
-  total_stars: 54798
+  github_repos: 425
+  total_stars: 54809
   total_forks: 9149
-  avg_stars: 129.5
-  avg_forks: 21.6
-  median_stars: 8
+  avg_stars: 129.0
+  avg_forks: 21.5
+  median_stars: 7
   median_forks: 1
   p25_stars: 2.0
   p75_stars: 24.0
@@ -2388,13 +2388,13 @@ by_year:
   max_stars: 29833
   max_forks: 5335
 - year: 2025
-  github_repos: 478
-  total_stars: 361455
-  total_forks: 64112
-  avg_stars: 756.2
-  avg_forks: 134.1
-  median_stars: 5.0
-  median_forks: 1.0
+  github_repos: 479
+  total_stars: 361484
+  total_forks: 64121
+  avg_stars: 754.7
+  avg_forks: 133.9
+  median_stars: 5
+  median_forks: 1
   p25_stars: 1.0
   p75_stars: 16.0
   p25_forks: 0.0
@@ -2402,13 +2402,13 @@ by_year:
   max_stars: 97355
   max_forks: 25140
 - year: 2026
-  github_repos: 399
-  total_stars: 19251
-  total_forks: 2960
-  avg_stars: 48.2
+  github_repos: 402
+  total_stars: 19276
+  total_forks: 2962
+  avg_stars: 48.0
   avg_forks: 7.4
-  median_stars: 2
-  median_forks: 0
+  median_stars: 2.0
+  median_forks: 0.0
   p25_stars: 0.0
   p75_stars: 6.0
   p25_forks: 0.0
@@ -2431,22 +2431,22 @@ by_year:
   max_forks: 2
 by_area:
 - name: systems
-  github_repos: 690
-  total_stars: 129684
-  total_forks: 19647
-  median_stars: 10.0
-  median_forks: 2.0
+  github_repos: 695
+  total_stars: 129764
+  total_forks: 19663
+  median_stars: 11
+  median_forks: 2
   p25_stars: 3.0
-  p75_stars: 35.2
+  p75_stars: 35.0
   p25_forks: 0.0
   p75_forks: 7.0
   max_stars: 19692
 - name: security
-  github_repos: 1669
-  total_stars: 630410
-  total_forks: 135273
-  median_stars: 5
-  median_forks: 1
+  github_repos: 1676
+  total_stars: 630476
+  total_forks: 135285
+  median_stars: 5.0
+  median_forks: 1.0
   p25_stars: 1.0
   p75_stars: 20.0
   p25_forks: 0.0
