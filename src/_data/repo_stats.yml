@@ -1,21 +1,21 @@
 overall:
-  github_repos: 2319
-  total_stars: 635167
-  total_forks: 125791
+  github_repos: 2325
+  total_stars: 635186
+  total_forks: 125793
   max_stars: 97355
   max_forks: 28694
-  zenodo_repos: 1324
-  total_views: 510954
-  total_downloads: 345045
-  avg_stars: 273.9
-  avg_forks: 54.2
+  zenodo_repos: 1341
+  total_views: 515101
+  total_downloads: 348563
+  avg_stars: 273.2
+  avg_forks: 54.1
   median_stars: 6
   median_forks: 1
   p25_stars: 1.0
   p75_stars: 23.0
   p25_forks: 0.0
   p75_forks: 5.0
-  last_updated: 2026-11-29 20:42:12 UTC
+  last_updated: 2026-12-01 14:40:03 UTC
 by_conference:
 - name: ACSAC
   github_repos: 284
@@ -1882,15 +1882,15 @@ by_conference:
     badges:
     - Artifacts Available + Functional + Reusable
 - name: USENIXSEC
-  github_repos: 760
-  total_stars: 363665
-  total_forks: 82030
-  avg_stars: 478.5
-  avg_forks: 107.9
+  github_repos: 766
+  total_stars: 363684
+  total_forks: 82032
+  avg_stars: 474.8
+  avg_forks: 107.1
   median_stars: 10
   median_forks: 2
   p25_stars: 3.0
-  p75_stars: 35.0
+  p75_stars: 34.5
   p25_forks: 0.0
   p75_forks: 6.0
   max_stars: 97355
@@ -1957,25 +1957,25 @@ by_conference:
     p25_forks: 1.0
     p75_forks: 6.0
   - year: 2025
-    github_repos: 191
-    total_stars: 257412
-    total_forks: 46274
-    avg_stars: 1347.7
-    avg_forks: 242.3
-    median_stars: 8
-    median_forks: 1
+    github_repos: 194
+    total_stars: 257426
+    total_forks: 46276
+    avg_stars: 1326.9
+    avg_forks: 238.5
+    median_stars: 8.0
+    median_forks: 1.0
     p25_stars: 3.0
-    p75_stars: 23.0
+    p75_stars: 22.2
     p25_forks: 0.0
     p75_forks: 4.0
   - year: 2026
-    github_repos: 87
-    total_stars: 1416
+    github_repos: 90
+    total_stars: 1421
     total_forks: 355
-    avg_stars: 16.3
-    avg_forks: 4.1
-    median_stars: 2
-    median_forks: 0
+    avg_stars: 15.8
+    avg_forks: 3.9
+    median_stars: 2.0
+    median_forks: 0.0
     p25_stars: 0.0
     p75_stars: 5.0
     p25_forks: 0.0
@@ -2388,13 +2388,13 @@ by_year:
   max_stars: 29833
   max_forks: 5335
 - year: 2025
-  github_repos: 479
-  total_stars: 361484
-  total_forks: 64121
-  avg_stars: 754.7
-  avg_forks: 133.9
-  median_stars: 5
-  median_forks: 1
+  github_repos: 482
+  total_stars: 361498
+  total_forks: 64123
+  avg_stars: 750.0
+  avg_forks: 133.0
+  median_stars: 5.0
+  median_forks: 1.0
   p25_stars: 1.0
   p75_stars: 16.0
   p25_forks: 0.0
@@ -2402,13 +2402,13 @@ by_year:
   max_stars: 97355
   max_forks: 25140
 - year: 2026
-  github_repos: 402
-  total_stars: 19276
+  github_repos: 405
+  total_stars: 19281
   total_forks: 2962
-  avg_stars: 48.0
-  avg_forks: 7.4
-  median_stars: 2.0
-  median_forks: 0.0
+  avg_stars: 47.6
+  avg_forks: 7.3
+  median_stars: 2
+  median_forks: 0
   p25_stars: 0.0
   p75_stars: 6.0
   p25_forks: 0.0
@@ -2442,9 +2442,9 @@ by_area:
   p75_forks: 7.0
   max_stars: 19692
 - name: security
-  github_repos: 1676
-  total_stars: 630476
-  total_forks: 135285
+  github_repos: 1682
+  total_stars: 630495
+  total_forks: 135287
   median_stars: 5.0
   median_forks: 1.0
   p25_stars: 1.0

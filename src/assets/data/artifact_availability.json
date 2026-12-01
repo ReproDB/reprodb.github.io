@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checked_at": "2026-11-29 20:46:26 UTC",
+    "checked_at": "2026-12-01 14:42:34 UTC",
     "total_urls": 3295,
-    "accessible_urls": 3187,
-    "accessibility_pct": 96.7,
+    "accessible_urls": 3191,
+    "accessibility_pct": 96.8,
     "by_platform": {
       "Bitbucket": {
         "total": 14,
@@ -32,8 +32,8 @@
       },
       "Zenodo": {
         "total": 1330,
-        "accessible": 1308,
-        "pct": 98.3
+        "accessible": 1312,
+        "pct": 98.6
       },
       "other": {
         "total": 323,
@@ -44,8 +44,8 @@
     "by_area": {
       "security": {
         "total": 2425,
-        "accessible": 2361,
-        "pct": 97.4
+        "accessible": 2365,
+        "pct": 97.5
       },
       "systems": {
         "total": 870,
@@ -101,8 +101,8 @@
       },
       "2026": {
         "total": 817,
-        "accessible": 804,
-        "pct": 98.4
+        "accessible": 808,
+        "pct": 98.9
       },
       "2027": {
         "total": 21,
@@ -207,8 +207,8 @@
       "2026": {
         "security": {
           "total": 656,
-          "accessible": 647,
-          "pct": 98.6
+          "accessible": 651,
+          "pct": 99.2
         },
         "systems": {
           "total": 161,
@@ -521,8 +521,8 @@
         },
         "Zenodo": {
           "total": 608,
-          "accessible": 597,
-          "pct": 98.2
+          "accessible": 601,
+          "pct": 98.8
         },
         "other": {
           "total": 14,
@@ -606,8 +606,8 @@
       },
       "USENIXSEC": {
         "total": 1192,
-        "accessible": 1175,
-        "pct": 98.6
+        "accessible": 1179,
+        "pct": 98.9
       },
       "WOOT": {
         "total": 70,
@@ -32405,7 +32405,7 @@
       "url_key": "artifact_url",
       "url": "https://doi.org/10.5281/zenodo.20438139",
       "platform": "Zenodo",
-      "accessible": false
+      "accessible": true
     },
     {
       "conference": "USENIXSEC",
@@ -32425,7 +32425,7 @@
       "url_key": "artifact_url",
       "url": "https://doi.org/10.5281/zenodo.20282807",
       "platform": "Zenodo",
-      "accessible": false
+      "accessible": true
     },
     {
       "conference": "USENIXSEC",
@@ -32605,7 +32605,7 @@
       "url_key": "artifact_url",
       "url": "https://doi.org/10.5281/zenodo.20412201",
       "platform": "Zenodo",
-      "accessible": false
+      "accessible": true
     },
     {
       "conference": "USENIXSEC",
@@ -32625,7 +32625,7 @@
       "url_key": "artifact_url",
       "url": "https://doi.org/10.5281/zenodo.20414886",
       "platform": "Zenodo",
-      "accessible": false
+      "accessible": true
     },
     {
       "conference": "USENIXSEC",
